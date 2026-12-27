@@ -1,0 +1,47 @@
+{
+    "geode":  "6.0.0",
+    "gd":  {
+               "win":  "2.2091",
+               "android":  "2.2091",
+               "mac":  "2.2091",
+               "ios":  "2.2091"
+           },
+    "id":  "justasizze.autodeafen",
+    "name":  "AutoDeafen",
+    "version":  "v1.0.0",
+    "developer":  "JustaSizze",
+    "description":  "Automatically deafens Discord (Ctrl+Shift+D) at a chosen percentage and undeafens on death or level completion.",
+    "dependencies":  {
+                         "geode.node-ids":  "\u003e=v1.23.3"
+                     },
+    "settings":  {
+                     "enabled":  {
+                                     "type":  "bool",
+                                     "name":  "Enabled",
+                                     "description":  "Enable or disable AutoDeafen completely",
+                                     "default":  true
+                                 },
+                     "show-toast":  {
+                                        "type":  "bool",
+                                        "name":  "Show Toast",
+                                        "description":  "Show notification banner at the bottom of the screen",
+                                        "default":  true
+                                    },
+                     "trigger-percent":  {
+                                             "type":  "int",
+                                             "name":  "Trigger Percent",
+                                             "description":  "Deafen Discord (F9) when reaching this percentage in Normal Mode",
+                                             "default":  75,
+                                             "min":  1,
+                                             "max":  99
+                                         },
+                     "notif-opacity":  {
+                                           "type":  "int",
+                                           "name":  "Notification Opacity",
+                                           "description":  "Opacity of the in-game notification (0 to 100)",
+                                           "default":  85,
+                                           "min":  0,
+                                           "max":  100
+                                       }
+                 }
+}
